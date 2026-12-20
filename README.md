@@ -1,2 +1,2 @@
 # Graduation-Project
-My first learning project in software engineering.
+Graduation Project: System Design and Implementation.
